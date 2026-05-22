@@ -1,0 +1,6 @@
+{
+  "name": "Mina 0800",
+  "description": "Relacionamentos focados em hobbies em Boa Vista-RR e Manaus-AM. Chat em tempo real, verificação de perfil, envio de fotos e sistema de moedas Drexcoin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
